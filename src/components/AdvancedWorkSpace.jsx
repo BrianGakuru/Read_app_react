@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Ruler } from 'lucide-react';
 
-const AdvancedWorkspace = () => {
+const AdvancedWorkSpace = () => {
     const [realValue, setRealValue] = useState(5);
     const [unit, setUnit] = useState('m');
     const [scaleFactor, setScaleFactor] = useState(50);
@@ -83,4 +83,4 @@ const AdvancedWorkspace = () => {
     );
 };
 
-export default AdvancedWorkspace;
+export default AdvancedWorkSpace;

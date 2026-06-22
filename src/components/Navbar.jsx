@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react'
 import { Menu, X, ChevronDown, BookOpen, Award, Compass } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { syllabusData } from '../data/syllabus' // Import your syllabus data matrix here
-import AdvancedWorkspace from './AdvancedWorkspace' // Import the interactive lab spaces here
+import AdvancedWorkSpace from './AdvancedWorkSpace' // Import the interactive lab spaces here
 
 const Navbar = () => {
     const [isScrolled, setIsScrolled] = useState(false)
@@ -179,7 +179,7 @@ const Navbar = () => {
 
                         {/* Scrolling Content viewport Injection Frame */}
                         <div className="p-5 md:p-8 flex-1 overflow-y-auto bg-white">
-                            <AdvancedWorkspace />
+                            <AdvancedWorkSpace />
                         </div>
                         
                     </div>
