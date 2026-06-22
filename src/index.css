@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand Colors - Standardized with hyphenation to map perfectly to classes */
+  --color-corp-navy: #0B2B35;
+  --color-corp-teal: #16657A;
+  --color-corp-teal-dark: #0F4C5C; /* Changed from corp-tealDark to corp-teal-dark */
+  --color-corp-orange: #EC5224;
+  --color-corp-accent: #BBB28A;   /* Keeps mapping consistent for classes like text-corp-accent */
+
+  /* Fonts */
+  --font-heading: 'Outfit', sans-serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+@keyframes scaleUp {
+  from { transform: scale(0.97); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.animate-scaleUp {
+  animation: scaleUp 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}

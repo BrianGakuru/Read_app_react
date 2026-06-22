@@ -1,0 +1,21 @@
+// tailwind.config.js
+export default {
+  theme: {
+    extend: {
+      colors: {
+        corp: {
+          navy: '#0B2B35',
+          teal: '#16657A',
+          tealDark: '#0F4C5C',
+          orange: '#EC5224',
+          accent: '#BBB28A',
+        }
+      },
+      fontFamily: {
+        heading: ['Outfit', 'sans-serif'],
+        body: ['Inter', 'sans-serif'],
+      }
+    },
+  },
+  plugins: [],
+}
