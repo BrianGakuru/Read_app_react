@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 import Navbar from './components/Navbar';
 import Sidebar from './components/Sidebar';
-import WorkspaceContainer from './components/WorkspaceContainer';
+import WorkspaceContainer from './components/WorkSpaceContainer';
 import { syllabusData } from './data/syllabus';
 import { ChevronRight } from 'lucide-react';
 
