@@ -1,0 +1,34 @@
+.card {
+    background: white;
+    padding: 2rem;
+    border-radius: 16px;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card::before{
+    background:linear-gradient(
+        #00e5ff, #ff00aa, #00ff88, #ffaa00
+    );
+
+    animation: spin 3s linear infinite;
+}
+
+@keyframes spin{
+    to{
+        transform: rotate(360deg);
+    }
+}
+
+
+.btn-custom {
+    background: linear-gradient(135deg, #2563eb, #9333ea);
+    transition: all 0.3s ease;
+}
+
+.btn-custom:hover {
+    transform: scale(1.05);
+}
